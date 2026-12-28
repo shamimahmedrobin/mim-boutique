@@ -94,10 +94,10 @@ section.block{padding:44px 0}
 .page-hero p{color:var(--muted);max-width:640px;margin:8px auto 0}
 .crumbs{font-size:14px;color:var(--muted);padding:18px 0 0}
 .crumbs a:hover{color:var(--terra)}
-.filters{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0}
+.filters{display:flex;gap:10px;flex-wrap:nowrap;margin:26px 0;max-width:640px}
 .filters a,.filters select{padding:9px 18px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-weight:600;font-family:inherit;font-size:15px;cursor:pointer}
 .filters a.on{background:var(--teal);color:#fff;border-color:var(--teal)}
-.filters select{margin-left:auto}
+.filters select{flex:1 1 0;min-width:0}
 .product{display:grid;grid-template-columns:1fr 1fr;gap:44px;padding:34px 0 10px}
 .p-art{border-radius:26px;aspect-ratio:1/1.02;box-shadow:var(--shadow)}
 .p-art .motif{font-size:170px}

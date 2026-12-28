@@ -112,6 +112,8 @@ function renderWishlist(){
 }
 document.addEventListener("DOMContentLoaded",()=>{
   updateCounts();renderCart();renderCheckoutSummary();renderWishlist();
+  const catSel=$("#cat-select");
+  if(catSel) catSel.addEventListener("change",()=>{location.href=catSel.value;});
   const sort=$("#sort");
   if(sort) sort.addEventListener("change",()=>{
     const grid=$("#shop-grid");let items=$$("#shop-grid .card");
