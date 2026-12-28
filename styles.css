@@ -169,13 +169,19 @@ footer.site{background:var(--teal-d);color:#d9e2d8;margin-top:56px}
 .ft a:hover{color:#f0c987}
 .ft .brand .bn{color:#fff}
 .ft p{color:#b9c8b6;font-size:15px;margin-top:12px;max-width:300px}
-.pay-badges{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
-.pay-badges span{background:rgba(255,255,255,.12);padding:4px 13px;border-radius:8px;font-weight:700;font-size:13.5px;color:#fff}
+.pay-badges{display:flex;gap:8px;margin-top:16px;flex-wrap:nowrap;max-width:380px}
+.pay-badge{flex:1 1 0;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;gap:5px;font-weight:800;font-size:15px;letter-spacing:.2px;overflow:hidden;white-space:nowrap}
+.pay-badge svg{flex-shrink:0}
+.pay-cod{background:#1d7a4f;color:#fff}
+.pay-cod .taka{width:22px;height:22px;border:2px solid #fff;border-radius:50%;display:grid;place-items:center;font-size:13px}
+.pay-bkash{background:#e2136e;color:#fff;font-style:italic}
+.pay-nagad{background:linear-gradient(135deg,#f6921e,#ee4023);color:#fff}
+.pay-card{background:#fff;color:#1a1f71;font-style:italic}
 .ft-bottom{border-top:1px solid rgba(255,255,255,.15);padding:16px 0;text-align:center;font-size:14px;color:#a9bda6}
 .bottom-nav{display:none}
 @media(max-width:960px){
  .grid{grid-template-columns:repeat(3,1fr)} .cats{grid-template-columns:repeat(2,1fr)}
- .trust{grid-template-columns:repeat(2,1fr)} .ft{grid-template-columns:1fr 1fr}
+ .trust{grid-template-columns:repeat(2,1fr)} .ft{grid-template-columns:1fr 1fr} .ft>div:first-child{grid-column:1/-1}
  nav.main{display:none}
 }
 @media(max-width:720px){
