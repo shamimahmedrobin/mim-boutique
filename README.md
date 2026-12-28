@@ -11,3 +11,8 @@ Open `index.html` in a browser, or serve the folder with any static server.
 
 ## Deploy
 GitHub Pages: Settings → Pages → Deploy from branch `main` / root.
+Vercel: Import this repo as a project (Framework Preset: Other, Root Directory: `./`,
+no build command, output = repository root). `vercel.json` is included
+(clean URLs, cache + security headers). Every push to `main` deploys production.
+
+Contact: 01741-328677 · fahimaalimim@gmail.com
