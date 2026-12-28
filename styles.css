@@ -63,8 +63,10 @@ section.block{padding:44px 0}
 .art::before{content:"";position:absolute;inset:12px;border:2px dashed rgba(255,255,255,.75);border-radius:14px}
 .art img.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .art::before{z-index:1;pointer-events:none}
-.thumb img{width:100%;height:100%;object-fit:cover;border-radius:11px}
-.cart-item .thumb img{width:100%;height:100%;object-fit:cover;border-radius:11px}
+.thumb{overflow:hidden;padding:0;flex-shrink:0}
+.thumb img{display:block;width:100%;height:100%;object-fit:cover;border-radius:11px}
+.cart-item .thumb{overflow:hidden;padding:0;flex-shrink:0}
+.thumb img{display:block;width:100%;height:100%;object-fit:cover;border-radius:11px}
 .art .motif{font-size:88px;color:rgba(255,255,255,.9);text-shadow:0 4px 18px rgba(0,0,0,.18);line-height:1}
 .art .stitch{position:absolute;left:0;right:0;height:0;border-top:3px dashed rgba(255,255,255,.55)}
 .badge{position:absolute;top:14px;left:14px;background:var(--terra);color:#fff;font-size:12.5px;font-weight:700;padding:3px 11px;border-radius:999px;z-index:2}
@@ -103,7 +105,7 @@ section.block{padding:44px 0}
 .p-art .motif{font-size:170px}
 .p-art img.photo{transition:transform .35s ease}
 .thumbs{display:flex;gap:12px;margin-top:14px}
-.thumb{width:76px;height:64px;border-radius:14px;border:3px solid transparent;cursor:pointer;display:grid;place-items:center;color:rgba(255,255,255,.9);font-size:30px}
+.thumb{width:76px;height:64px;border-radius:14px;border:3px solid transparent;cursor:pointer;display:block;background:none}
 .thumb.on{border-color:var(--terra)}
 .p-info h1{font-size:clamp(28px,3.6vw,40px);color:var(--teal-d)}
 .p-info .price{font-size:30px;margin:10px 0}
